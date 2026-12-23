@@ -1,46 +1,57 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Mostafa Majidy — @Realmajidy" width="100%" />
+<img src="assets/profile-hero.png" alt="Mostafa Majidy" width="100%" />
 
 </div>
 
 <br />
 
-## Featured Release
+## Mostafa Majidy
+
+Software developer & backend architect. I build the APIs and services behind products, as well as the desktop and mobile apps people use every day.
+
+<div dir="rtl" align="right">
+
+توسعه‌دهنده نرم‌افزار و معمار بک‌اند. هم سرویسی را می‌سازم که پشت محصول کار می‌کند، هم برنامه‌ای را که کاربر هر روز باز می‌کند.
+
+</div>
+
+<br />
+
+<p>
+  <a href="https://mostafamajidi.ir/"><img src="https://img.shields.io/badge/Website-mostafamajidi.ir-FFFFFF?style=flat-square&labelColor=141414" alt="Website" /></a>
+  <a href="https://github.com/Realmajidy/freedom-way/releases/latest"><img src="https://img.shields.io/badge/Latest%20Release-Freedom%20Way%20v1.7.0-D4D4D4?style=flat-square&labelColor=141414" alt="Freedom Way v1.7.0" /></a>
+</p>
+
+---
+
+### Focus & Stack
+
+| Area | Technologies |
+| --- | --- |
+| **Backend & Web** | PHP · Go · REST APIs · SQL · TypeScript |
+| **Mobile & Desktop** | Flutter (Dart) · Android · iOS · Windows |
+| **Currently** | SkyTop · Independent products |
+
+---
+
+### Released Software
 
 <table>
   <tr>
-    <td width="96" align="center" valign="middle">
+    <td width="88" align="center" valign="middle">
       <a href="https://github.com/Realmajidy/freedom-way">
-        <img src="https://raw.githubusercontent.com/Realmajidy/freedom-way/main/assets/freedom-way-icon.png" alt="Freedom Way" width="68" height="68" />
+        <img src="https://raw.githubusercontent.com/Realmajidy/freedom-way/main/assets/freedom-way-icon.png" alt="Freedom Way" width="60" height="60" />
       </a>
     </td>
     <td valign="middle">
-      <h3 style="margin:0;">Freedom Way &nbsp;<code>v1.7.0</code></h3>
+      <h4 style="margin:0;">Freedom Way <code>v1.7.0</code></h4>
+      <p>Windows tool for finding working connections, switching between System Proxy and TUN, and managing private configs locally.</p>
       <p>
-        <strong>Open Path. Full Control.</strong> — Native Windows WinUI&nbsp;3 network control platform with a Rust core, interactive 3D monochrome globe, System Proxy &amp; Wintun TUN with atomic rollback, zero WebView2, and zero telemetry.
-      </p>
-      <p>
-        <a href="https://github.com/Realmajidy/freedom-way"><img src="https://img.shields.io/badge/Overview-EN%20%2F%20FA-FFFFFF?style=flat-square&labelColor=141414" alt="Overview EN/FA" /></a>
-        <a href="https://github.com/Realmajidy/freedom-way/releases/latest"><img src="https://img.shields.io/badge/Download-v1.7.0%20Windows%20x64-D4D4D4?style=flat-square&labelColor=141414" alt="Download v1.7.0" /></a>
-        <img src="https://img.shields.io/badge/Release-Official%20Binaries-A3A3A3?style=flat-square&labelColor=141414" alt="Official Binaries" />
+        <a href="https://github.com/Realmajidy/freedom-way">English</a> &nbsp;·&nbsp;
+        <a href="https://github.com/Realmajidy/freedom-way/blob/main/README.fa.md">فارسی</a> &nbsp;·&nbsp;
+        <a href="https://github.com/Realmajidy/freedom-way/releases/latest">Download v1.7.0</a>
       </p>
     </td>
   </tr>
 </table>
-
-<div dir="rtl" align="right">
-
-<p>
-  <strong>Freedom Way</strong> یک نرم‌افزار نیتیو، مینیمال و پرسرعت برای کنترل شبکه روی ویندوز (WinUI&nbsp;3 + Rust) است؛ بدون WebView2 و بدون تله‌متری. برای دریافت نسخه آماده استفاده (<strong>Full</strong> یا <strong>Portable</strong>) و مطالعه راهنمای فارسی به <a href="https://github.com/Realmajidy/freedom-way/blob/main/README.fa.md"><strong>صفحه فارسی Freedom Way</strong></a> یا <a href="https://github.com/Realmajidy/freedom-way/releases/latest"><strong>صفحه Releases</strong></a> مراجعه کنید.
-</p>
-
-</div>
-
----
-
-<div align="center">
-
-<sub>Building clean, fast, privacy-first software · <strong>Realmajidy</strong></sub>
-
-</div>
